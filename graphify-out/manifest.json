@@ -1,0 +1,62 @@
+{
+  "src/textstats/__init__.py": {
+    "mtime": 1797366909.0317492,
+    "seen": 1797367104.543651,
+    "ast_hash": "03c2d742ab76ca8a47c923520e6e9d24",
+    "semantic_hash": ""
+  },
+  "src/textstats/__main__.py": {
+    "mtime": 1797366909.038063,
+    "seen": 1797367104.543659,
+    "ast_hash": "5f014c60936493b1367ddba4bbeab33d",
+    "semantic_hash": ""
+  },
+  "src/textstats/frequency.py": {
+    "mtime": 1797366909.034189,
+    "seen": 1797367104.5436623,
+    "ast_hash": "3b0a5a0c62850a976dbf33f7f29940c1",
+    "semantic_hash": ""
+  },
+  "src/textstats/readability.py": {
+    "mtime": 1797366909.0356376,
+    "seen": 1797367104.5436642,
+    "ast_hash": "8738c1638823410103711933b112d217",
+    "semantic_hash": ""
+  },
+  "src/textstats/report.py": {
+    "mtime": 1797366909.0368762,
+    "seen": 1797367104.5436656,
+    "ast_hash": "ca731a6f2fbd8d1c11cff5ec3d45f844",
+    "semantic_hash": ""
+  },
+  "src/textstats/tokenize.py": {
+    "mtime": 1797366909.0329003,
+    "seen": 1797367104.5436678,
+    "ast_hash": "bc0fe912bfb52728f9cd83fedba41b98",
+    "semantic_hash": ""
+  },
+  "tests/test_frequency.py": {
+    "mtime": 1797366909.040375,
+    "seen": 1797367104.5436695,
+    "ast_hash": "917a8b65b076e92710d4f50f48c76525",
+    "semantic_hash": ""
+  },
+  "tests/test_readability.py": {
+    "mtime": 1797366909.0415182,
+    "seen": 1797367104.5436711,
+    "ast_hash": "7dc48b96f9c470dd23a1748b7c049d8d",
+    "semantic_hash": ""
+  },
+  "tests/test_tokenize.py": {
+    "mtime": 1797366909.039225,
+    "seen": 1797367104.5436728,
+    "ast_hash": "f5c7b7a2685c76812558888a77f45e9e",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797366909.0294356,
+    "seen": 1797367104.5436745,
+    "ast_hash": "191b964ff28472f003d707bb16a986df",
+    "semantic_hash": ""
+  }
+}
